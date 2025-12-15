@@ -1,0 +1,130 @@
+body{
+    margin:0;
+    padding: 0;
+}
+nav{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    background-color: rgba(85, 108, 110, 0.501);
+}
+.menus-container{
+    display: flex;
+    justify-content:space-around ;
+    align-items: center;
+    list-style: none;
+    font-size: 20px;
+}
+.item{
+    padding: 7px;
+}
+.banner-container{
+    
+    width: 100%;
+    height: 500px;
+    background-image: url(./Photo/banner.jpeg),linear-gradient( rgba(0, 0, 0,0.4),rgba(0, 0, 0,0.2));
+    background-size: cover;
+    margin-top:-25px ;
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    margin:auto;
+    text-align: center;
+   background-blend-mode: overlay;
+
+}
+.btn{
+    padding:15px 30px;
+    border:none;
+}
+.btn-disco{
+    background-color: brown;
+}
+.title{
+    font-size: 70px;
+}
+.jibon{
+    color:brown;
+}
+.des-color{
+    color:bisque;
+}
+.logo-container{
+    align-items: flex-start;
+}
+.service-container{
+  background-image:  url(./Photo/underbanner.jpeg),linear-gradient( rgba(0, 0, 0,0.6),rgba(0, 0, 0,0.7));
+ 
+    width :100%;
+    height:100vh;
+    padding:20px;
+    background-blend-mode: overlay;
+
+}
+.description{
+    width:60px;
+
+}
+.author-container{
+    display: flex;
+    align-items:center;
+
+}
+.author-profile{
+    margin-right: 20px;
+    display:flex;
+    align-items: center;
+ border-right:2px solid red;
+ padding-right: 20px;
+}
+.profile-image{
+    width:50px;
+    height: 50px;
+    border-radius: 50px;
+   
+}
+.box-image{
+    width:100px;
+
+}
+.box{
+    box-shadow: 4px 8px 16px gray;
+    height:150px;
+    width:150px;
+    padding:20px;
+    text-align:center;
+    border-radius:5px ;
+    
+
+}
+.box-container{
+    display:flex;
+}
+.service-container{
+    display:flex;
+    align-items: center;
+    justify-content: center;
+    width:100%;
+    margin:auto;
+    color:white;
+    
+}
+.icon{
+    width:50px;
+    height:50px;
+    border-radius: 50px ;
+}
+.facebook-icon{
+    display:flex;
+}
+.appointment-container{
+    display:flex;
+    width:70%;
+    margin:auto;
+    align-items: center;
+    justify-content: space-around;
+    padding:30px;
+    border-radius: 10px;
+    background-color: rgb(56, 72, 72),;
+    background-blend-mode: overlay;
+}
